@@ -74,3 +74,20 @@ I enjoy building web applications, exploring new technologies, and developing pr
 *Always learning. Always building.*
 
 </div>
+
+---
+
+## 💡 What I'm Working On
+
+- Developing personal full-stack applications
+- Exploring modern web technologies
+- Improving my frontend and backend development skills
+- Learning and experimenting with new tools and technologies
+
+---
+
+<div align="center">
+
+*More updates coming soon.*
+
+</div>
