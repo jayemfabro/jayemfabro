@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="./coding-banner.gif.gif" width="100%" alt="Animated coding character" />
@@ -65,6 +66,45 @@ I enjoy building web applications, exploring new technologies, and developing pr
 <img src="https://img.shields.io/badge/ESP32-00979D?style=for-the-badge&logo=espressif&logoColor=white" />
 <img src="https://img.shields.io/badge/IoT_Integration-6A5ACD?style=for-the-badge" />
 </p>
+
+---
+
+## 🏆 Certifications & Training
+
+| Certificate | Issuing Organization | Date |
+|---|---|---|
+| C++ Advanced | Cisco Networking Academy | August 25, 2025 |
+| C++ Essentials 1 | Cisco Networking Academy | August 25, 2025 |
+| Digital Safety and Security Awareness | Cisco Networking Academy | August 25, 2025 |
+| Ethical Hacker | Cisco Networking Academy | December 11, 2025 |
+| AI-Powered Future: Mastering Prompt Engineering in Generative AI | DICT Region V | September 6, 2025 |
+| Introduction to Cybersecurity and Common Digital Threats | Mindoro State University | October 11, 2025 |
+
+### Certificate Gallery
+
+<div align="center">
+
+<a href="./certificates/1.png">
+<img src="./certificates/1.png" width="280" alt="Certificate 1" />
+</a>
+<a href="./certificates/Picture1.png">
+<img src="./certificates/Picture1.png" width="280" alt="Certificate 2" />
+</a>
+<a href="./certificates/Screenshot%202026-12-05%20151810.png">
+<img src="./certificates/Screenshot%202026-12-05%20151810.png" width="280" alt="Certificate 3" />
+</a>
+
+<a href="./certificates/Screenshot%202026-12-05%20151856.png">
+<img src="./certificates/Screenshot%202026-12-05%20151856.png" width="280" alt="Certificate 4" />
+</a>
+<a href="./certificates/Screenshot%202026-12-05%20151918.png">
+<img src="./certificates/Screenshot%202026-12-05%20151918.png" width="280" alt="Certificate 5" />
+</a>
+<a href="./certificates/Screenshot%202026-12-05%20152031.png">
+<img src="./certificates/Screenshot%202026-12-05%20152031.png" width="280" alt="Certificate 6" />
+</a>
+
+</div>
 
 ---
 
