@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="./coding-banner.gif.gif" width="100%" alt="Animated coding character" />
@@ -83,6 +82,16 @@ I enjoy building web applications, exploring new technologies, and developing pr
 - Exploring modern web technologies
 - Improving my frontend and backend development skills
 - Learning and experimenting with new tools and technologies
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="./stats/github-dashboard.svg" width="100%" alt="GitHub statistics dashboard showing contributions, streaks, weekday activity, top languages, repositories, stars, and followers" />
+
+</div>
 
 ---
 
