@@ -89,9 +89,11 @@ I enjoy building web applications, exploring new technologies, and developing pr
 ## 🐍 Contribution Snake
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/jayemfabro/jayemfabro/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jayemfabro/jayemfabro/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jayemfabro/jayemfabro/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/jayemfabro/jayemfabro/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
 </div>
 
 ---
