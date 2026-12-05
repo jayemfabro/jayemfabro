@@ -86,6 +86,16 @@ I enjoy building web applications, exploring new technologies, and developing pr
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/jayemfabro/jayemfabro/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
 <div align="center">
 
 *More updates coming soon.*
